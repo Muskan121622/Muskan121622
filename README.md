@@ -61,7 +61,7 @@ I believe in learning by building, contributing through meaningful engineering w
 <img src="https://github-profile-trophy.vercel.app/?username=Muskan121622&theme=tokyonight&no-frame=true&margin-w=8&column=6"/>
 
 </div>
-<a href="https://gitscore.live/Muskan121622"><img src="https://gitscore.live/api/badge/Muskan121622" alt="GitScore"/></a>
+
 ---
 
 ## ⚡ Engineering Highlights
