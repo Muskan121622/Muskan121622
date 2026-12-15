@@ -32,7 +32,15 @@ My interests lie at the intersection of Software Engineering, Artificial Intelli
 I believe in learning by building, contributing through meaningful engineering work and solving problems that create measurable impact.
 
 ---
+### 🏅 GitHub Score
 
+<div align="center">
+
+<a href="https://gitscore.live/Muskan121622">
+  <img width="90%" src="https://lh3.googleusercontent.com/d/1I5MkWlsW3OaFlzHBjhnLJj6xXr4gJ876" alt="GitScore Profile Card" />
+</a>
+
+</div>
 
 ## 📊 GitHub Analytics
 
