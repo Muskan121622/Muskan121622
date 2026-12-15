@@ -25,7 +25,7 @@
 
 ---
 
-## 👩‍💻 About Me
+
 
 I'm **Muskan Kumari**, a Software Developer and AI/ML Engineer pursuing B.Tech .
 
