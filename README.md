@@ -54,11 +54,13 @@ I believe in learning by building, contributing through meaningful engineering w
 
 </div>
 
+
+
 ### 🏅 GitHub Profile Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Muskan121622&theme=tokyonight&no-frame=true&margin-w=8&column=6"/>
+<img src="./assets/trophy.svg" alt="GitHub Profile Trophies" />
 
 </div>
 
