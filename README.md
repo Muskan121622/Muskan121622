@@ -45,6 +45,8 @@ My interests lie at the intersection of Software Engineering, Artificial Intelli
 I believe in learning by building, contributing through meaningful engineering work and solving problems that create measurable impact.
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
 ### 🏅 GitHub Score
 
 <div align="center">
@@ -54,6 +56,7 @@ I believe in learning by building, contributing through meaningful engineering w
 </a>
 
 </div>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 GitHub Analytics
 
@@ -68,6 +71,7 @@ I believe in learning by building, contributing through meaningful engineering w
 </div>
 
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 🏅 GitHub Profile Trophies
 
@@ -78,6 +82,7 @@ I believe in learning by building, contributing through meaningful engineering w
 </div>
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## ⚡ Engineering Highlights
 
@@ -103,6 +108,7 @@ I believe in learning by building, contributing through meaningful engineering w
 | LeetCode | 700+ DSA problems |
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🌍 Open Source Contributions
 
@@ -117,7 +123,6 @@ I actively contribute to open-source ecosystems by exploring unfamiliar codebase
 - Implementing improvements through structured pull requests.
 - Working with maintainers and incorporating code review feedback.
 - Following testing, debugging and contribution guidelines.
-
 **Contribution Highlights**
 - 10+ merged PRs (reported).
 - Repository contributions: [ADD REPOSITORY NAMES]
@@ -174,12 +179,13 @@ My goal is not simply to increase the number of PRs, but to contribute meaningfu
 
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🚀 Featured Projects
 
 ### 🌾 AgriSphere AI – Intelligent Smart Farming Platform
 
-**Solo Founder & Builder | Selected for AMD Slingshot Accelerator**
+**Solo  Builder | Selected for AMD Slingshot Accelerator**
 
 An AI-powered agricultural platform designed to help farmers make data-driven decisions.
 
@@ -240,6 +246,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 `Python` `AI/ML` `NEAR Protocol` `IPFS` `AWS`
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 💼 Professional Experience
 
@@ -255,6 +262,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 - Worked on debugging, backend integration and internal automation.
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🏆 Hackathons & Achievements
 
@@ -270,6 +278,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 | VibeCodeArena | Rank #10 (reported) |
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🧠 Data Structures & Algorithms
 
@@ -287,6 +296,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 </div>
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🛠️ Tech Stack
 
@@ -331,6 +341,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🐍 Contribution Activity
 
@@ -341,6 +352,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 </div>
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🤝 Let's Connect
 
@@ -364,8 +376,10 @@ I'm open to opportunities and collaborations in:
 <img src="https://komarev.com/ghpvc/?username=Muskan121622&label=Profile+Views&color=blueviolet&style=flat-square"/>
 <img src="https://img.shields.io/github/followers/Muskan121622?style=flat-square&logo=github&label=Followers"/>
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
 ### "Build. Break. Learn. Contribute. Repeat."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a0533,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:3b0764,75:7e22ce,100:0d1117&height=130&section=footer&text=Build.%20Break.%20Learn.%20Contribute.%20Repeat.&fontSize=18&fontColor=f3e8ff&fontAlignY=65" width="100%"/>
 
 </div>
