@@ -323,7 +323,7 @@ Decentralized AI-driven road incident management system combining intelligent an
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Muskan121622/Muskan121622/output/github-contribution-grid-snake.svg" width="100%"/>
+<img src="./dist/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
 
 </div>
 
