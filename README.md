@@ -48,7 +48,7 @@ I believe in learning by building, contributing through meaningful engineering w
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 🏅 GitHub Score
-
+## Top 1% of GitHub accounts 
 <div align="center">
 
 <a href="https://gitscore.live/Muskan121622">
