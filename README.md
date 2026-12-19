@@ -125,8 +125,7 @@ I actively contribute to open-source ecosystems by exploring unfamiliar codebase
 - Following testing, debugging and contribution guidelines.
 **Contribution Highlights**
 - 10+ merged PRs (reported).
-- Repository contributions: [ADD REPOSITORY NAMES]
-- Issues resolved: [ADD VERIFIED COUNT]
+
 
 ### 🏆 GirlScript Summer of Code 2025 – GSSoC'25
 
