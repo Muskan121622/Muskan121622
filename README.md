@@ -47,13 +47,14 @@ I believe in learning by building, contributing through meaningful engineering w
 ---
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<h2 align="center">🎬 My Introduction Video</h2>
+ ### My portfolio
+ 
 
-<div align="center">
-  <video width="80%" controls>
-    <source src="https://drive.google.com/uc?export=download&id=1LyBX1ajqdb2-ykcghEfP_EUT6ktId12L" type="video/mp4">
-  </video>
-</div>
+https://github.com/user-attachments/assets/c1b63dd6-563e-4590-b275-77da45557dfa
+
+
+
+
 
 
 
