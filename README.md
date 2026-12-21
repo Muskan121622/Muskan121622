@@ -50,7 +50,18 @@ I believe in learning by building, contributing through meaningful engineering w
  ### My portfolio
  
 
-https://github.com/user-attachments/assets/c1b63dd6-563e-4590-b275-77da45557dfa
+
+
+
+<div align="center">
+  <video
+    src="https://github.com/user-attachments/assets/c1b63dd6-563e-4590-b275-77da45557dfa"
+    width="100%"
+    height="600"
+    controls>
+  </video>
+</div>
+
 
 
 
