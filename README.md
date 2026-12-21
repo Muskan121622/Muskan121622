@@ -47,6 +47,17 @@ I believe in learning by building, contributing through meaningful engineering w
 ---
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
+<h2 align="center">🎬 My Introduction Video</h2>
+
+<div align="center">
+  <video width="80%" controls>
+    <source src="https://drive.google.com/uc?export=download&id=1LyBX1ajqdb2-ykcghEfP_EUT6ktId12L" type="video/mp4">
+  </video>
+</div>
+
+
+
+
 ### 🏅 GitHub Score
 ## Top 1% of GitHub accounts 
 <div align="center">
